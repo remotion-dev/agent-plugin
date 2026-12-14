@@ -1,7 +1,7 @@
 ---
 name: remotion-best-practices
 description: Router for all Remotion skills
-version: 4.0.549
+version: 4.0.550
 ---
 
 ## Preserve user changes
@@ -54,7 +54,7 @@ npx remotion studio
 
 This will start a long-running process and print the server URL for the preview.
 If the server is already started, it will print the URL and refocus the browser.
-Open the exact URL in the agent client's available browser, such as the integrated browser in GitHub Copilot (VS Code) or Cursor. Verify that Studio loads. If no browser tool is available, keep the preview server running and provide the URL to the user.
+Open the exact URL in the agent client's available browser, such as the integrated browser in GitHub Copilot (VS Code) or Grok Build. Verify that Studio loads. If no browser tool is available, keep the preview server running and provide the URL to the user.
 You can visit a specific composition by navigating to `/[composition-id]`, for example `http://localhost:3000/MapAnimation`.
 
 ### More options
